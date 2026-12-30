@@ -41,6 +41,6 @@ Selenium UI test framework
 - Parallel execution with a ThreadLocal driver, failure screenshots in the reports
 - CI on GitHub Actions, Allure reports
 
-## Contact
+### Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/podsho-boshkhuja)
+[LinkedIn](https://www.linkedin.com/in/podsho-boshkhuja) | Washington DC-Baltimore Area | Open to SDET and QA automation roles
